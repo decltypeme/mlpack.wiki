@@ -3,7 +3,7 @@ The objective is to add support and API for ensemble methods in classification. 
 
 # Background
 
-\[1\] and \[2\] provide an easy to follow introduction of ensemble methods and different methods for constructing ensembles. Two main concepts related to ensemble methods are accuracy of the ensemble classifier and diversity of the underlying classifiers which are discussed in [3]. 
+\[1\] and \[2\] provide an easy to follow introduction of ensemble methods and different methods for constructing ensembles. Two main concepts related to ensemble methods are accuracy of the ensemble classifier and diversity of the underlying classifiers which are discussed in \[3\].
 
 # API design
 
@@ -32,7 +32,8 @@ Confidence | Confidence Scores of each class
 
 ## The Training (Train()) task.
 
-The training is a bit more complex than classification
+The training is a bit more complex than classification because the need to induce diversity among the classifiers. Diversity can be achieved by dividing the features or the points among the classifiers. \[1\] discusses the different ways to construct ensemble classifiers.
+
 # Tests
 
 Testing will involve ongoing development of the modules and the different ensemble methods techniques. This will involve generating some test cases for small modular functions that perform computational or statistical functions. Functions that do classification tasks will be tested against classification datasetst such as the ones available from UCI's machine learning repository [For example, the Iris dataset]. A large testing experiment can be drafted in the form of a tutorial.
@@ -45,4 +46,4 @@ At the end, documentation of the delivered binaries and API will be delivered an
 
 \[2\]: "Rokach, Lior. Ensemble-based classifiers" http://link.springer.com/article/10.1007%2Fs10462-009-9124-7
 
-[3]: http://www.clei.org/cleiej/papers/v8i2p1.pdf
+\[3\]: http://www.clei.org/cleiej/papers/v8i2p1.pdf
