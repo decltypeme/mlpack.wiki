@@ -150,7 +150,7 @@ https://github.com/decltypeme
 
 *Have you taken any coursework relevant to machine learning?*
 
-I informally [partially] audited a course on neural networks and genetic algorithms. I watched most of Dr. Andrew Ng's lectures on ML. During my training (as in the research summary linked above) at Nile University, I was trained on various machine learning topics such as classification, clustering, ensemble methods, feature selection and dimensionality reduction.
+I informally [partially] audited a course on neural networks and genetic algorithms. I watched most of Dr. Andrew Ng's lectures on ML on Coursera. During my training (as in the research summary linked above) at Nile University, I was trained on various machine learning topics such as classification, clustering, ensemble methods, feature selection and dimensionality reduction.
 
 *What areas of machine learning are you familiar with?*
 
