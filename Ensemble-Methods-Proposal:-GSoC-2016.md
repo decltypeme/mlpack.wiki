@@ -34,6 +34,14 @@ Confidence | Confidence Scores of each class
 
 The training is a bit more complex than classification because the need to induce diversity among the classifiers. Diversity can be achieved by dividing the features or the points among the classifiers. \[1\] discusses the different ways to construct ensemble classifiers.
 
+Potential Layout of the parameters to Train()
+*Input and return parameters are listed*: Return parameters can be passed by reference to be overriden as in the case of Naive Bayes in mlpack for example.
+
+Parameter | Description
+------------ | -------------
+Data | The points used for training
+Method | The method used for constructing the ensemble classifier [how the classifiers will be trained and using what features and which points]
+
 # Tests
 
 Testing will involve ongoing development of the modules and the different ensemble methods techniques. This will involve generating some test cases for small modular functions that perform computational or statistical functions. Functions that do classification tasks will be tested against classification datasetst such as the ones available from UCI's machine learning repository [For example, the Iris dataset]. A large testing experiment can be drafted in the form of a tutorial.
