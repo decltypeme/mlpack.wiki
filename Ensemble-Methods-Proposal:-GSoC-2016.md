@@ -56,17 +56,17 @@ Date | Task
 ------------ | -------------
 23 May - 26 May | Discuss and propose a detailed design of how the API will look like 
 29 May - 2 June | Code Refactoring and updates of existing mlpack classifiers
-5 June - 9 June | 
-12 June - 16 June | 
-19 June - 23 June | 
-26 June - 30 June | 
-3 July - 7 July | 
-10 July - 14 July | 
-17 July - 21 July | 
-24 July - 28 July | 
-31 July - 4 August | 
-7 August - 11 August | 
-14 August - 23 August |
+5 June - 9 June | Implementation of the ensemble methods class (mainly classification feature)
+12 June - 16 June | Add different fusion techniques
+19 June - 23 June | Unit testing and API documentation of the classification feature
+26 June - 30 June | Implementation of different methods for constructing ensemble classifiers
+3 July - 7 July | Cont'd
+10 July - 14 July | Unit testing and API documentation for constructing ensemble classifiers
+17 July - 21 July | Preparing and building binaries for the main ensemble methods techniques
+24 July - 28 July | Testing of the binaries and writing tutorials for how to use them
+31 July - 4 August | Error-Correcting Out Codes (ECOC) \[if time permits\]
+7 August - 11 August | Complete test experiments on datasets and writing tutorials for that
+14 August - 23 August | Finalizing documentation, bug fixes
 
 # References
 \[1\]: "Dietterich, Thomas G. Ensemble Methods in Machine Learning" http://web.engr.oregonstate.edu/~tgd/publications/mcs-ensembles.pdf
