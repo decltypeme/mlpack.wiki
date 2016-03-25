@@ -4,13 +4,13 @@ https://github.com/decltypeme/mlpack/wiki/Ensemble-Methods-Proposal:-GSoC-2016
 ##### Table of Contents  
 1. [Objective](#objective)  
 2. [Background](#background)
-3. [What to be implemented] (#what-to-be-implemented)
-4. [API design] (#api-design)
-5. [Tests] (#tests)
-6. [Documentation] (#documentation)
-7. [Tentative Schedule] (#tentative-Schedule)
-8. [References] (#references)
-9. [About Me] (#about-me)
+3. [What to be implemented](#what-to-be-implemented)
+4. [API design](#api-design)
+5. [Tests](#tests)
+6. [Documentation](#documentation)
+7. [Tentative Schedule](#tentative-Schedule)
+8. [References](#references)
+9. [About Me](#about-me)
 
 # Objective
 The objective is to add support and API for ensemble methods in classification. Ensemble methods group different classifiers together and fuse their "opinions". Often, ensemble methods outperform single classifiers if implemented correctly. This project has two main tracks, a track to fuse results from already-trained models. The other one is training child models from a large dataset to ensure diversity. Also, proper examples, tutorials and documentation will be written.
