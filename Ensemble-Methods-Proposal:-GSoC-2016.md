@@ -1,9 +1,16 @@
 # Objective
 The objective is to add support and API for ensemble methods in classification. Ensemble methods group different classifiers together and fuse their "opinions". Often, ensemble methods outperform single classifiers if implemented correctly. This project has two main tracks, a track to fuse results from already-trained models. The other one is training child models from a large dataset to ensure diversity.
 
+# Background
+
+[1][ref1] provides an easy to follow introduction of ensemble methods and different methods for constructing ensembles. 
+
 # API design
 
-The Ensemble method itself will act as the kernel of an operating system. It will interface the underlying classifiers 
+The ensemble object will mainly interface the underlying classifiers. There are two possible ways to interface the classifiers with the ensemble object.
+
+1. Using variadic templates by sending the underlying classifier types as template parameters
+2. Sending the Train() and Classify() function pointers of every underlying classifier to be at the disposal of the ensemble object. They could be one of mlpack's classifier or any Train() and Classify() method that comply with the intended signature (input features and classification results).
 
 Now, we describe the two main functionalities Train() and Classify(). Other basic functionalities such as serialization, cross-validation, and retrieving information about its component classifiers will be implemented.
 
@@ -30,5 +37,8 @@ The training is a bit more complex than classification
 
 Testing will involve ongoing development of the modules and the different ensemble methods techniques. This will involve generating some test cases for small modular functions that perform computational or statistical functions. Functions that do classification tasks will be tested against classification datasetst such as the ones available from UCI's machine learning repository [For example, the Iris dataset]. A large testing experiment can be drafted in the form of a tutorial.
 
-#Documentation
+# Documentation
 At the end, documentation of the delivered binaries and API will be delivered and integrated into mlpack. Also, examples will be provided [probably writing tutorials and performing tests will be interleaved].
+
+# References
+[ref1]: http://web.engr.oregonstate.edu/~tgd/publications/mcs-ensembles.pdf  "Dietterich, Thomas G. Ensemble Methods in Machine Learning"
