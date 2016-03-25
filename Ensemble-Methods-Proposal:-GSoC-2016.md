@@ -21,7 +21,7 @@ The objective is to add support and API for ensemble methods in classification. 
 
 # What to be implemented
 
-*It is a tentative list however, maybe others will be added or these will be changed.*
+**It is a tentative list however, maybe some of the methods will be removed or changed or some other methods will be added.**
 
 As in https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume11/opitz99a-html/node3.html
 
@@ -35,7 +35,7 @@ From \[3\]:
 
 + Error-Correcting Out Codes
 
-And depending on time, maybe one or two of these methods: 
+And depending on time, maybe none, one or two of these methods: 
 
 + Trained fusers: Neural fuser From \[4\]
 
