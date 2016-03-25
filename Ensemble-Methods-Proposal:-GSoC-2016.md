@@ -26,7 +26,7 @@ Potential Layout of the parameter to Classify()
 Parameter | Description
 ------------ | -------------
 Data | Features of the points to be classified
-Fusion method | Can be specified at earlier point during or after the construction of the ensemble object. It determines what fusion rule is used to make the decision.
+Fusion method | Can be specified at earlier point during or after the construction of the ensemble object. It determines what fusion rule is used to make the decision. It can also be statically specified as a template parameter.
 Classes | The classes returned after classification and fusing 
 Confidence | Confidence Scores of each class
 
