@@ -3,7 +3,7 @@ The objective is to add support and API for ensemble methods in classification. 
 
 # Background
 
-[1][ref1] provides an easy to follow introduction of ensemble methods and different methods for constructing ensembles. 
+\[1\] provides an easy to follow introduction of ensemble methods and different methods for constructing ensembles. 
 
 # API design
 
@@ -41,4 +41,4 @@ Testing will involve ongoing development of the modules and the different ensemb
 At the end, documentation of the delivered binaries and API will be delivered and integrated into mlpack. Also, examples will be provided [probably writing tutorials and performing tests will be interleaved].
 
 # References
-[ref1]: http://web.engr.oregonstate.edu/~tgd/publications/mcs-ensembles.pdf  "Dietterich, Thomas G. Ensemble Methods in Machine Learning"
+\[1\]: http://web.engr.oregonstate.edu/~tgd/publications/mcs-ensembles.pdf  "Dietterich, Thomas G. Ensemble Methods in Machine Learning"
