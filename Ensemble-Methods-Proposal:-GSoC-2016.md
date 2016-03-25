@@ -7,11 +7,25 @@ The Ensemble method itself will act as the kernel of an operating system. It wil
 
 Now, we describe the two main functionalities Train() and Classify(). Other basic functionalities such as serialization, cross-validation, and retrieving information about its component classifiers will be implemented.
 
-## We start by describing the classification (Classify()) task.
+## The classification (Classify()) task.
 
+It is better to start the development by implementing the classification task which will deal with previously built models. Ensemble methods will highly depend on the already implemented mlpack classifiers. Because there is no current absolute hierarchical organization of the classifiers in mlpack, it will be the responsibility of the developer using the API to create the classifier objects and pass their *train()* and *classify* functions to the ensemble object.
 
-Ensemble methods will highly depend on the already implemented mlpack classifiers. Because there is no current absolute hierarchical organization of the classifiers, we are 
+A call to the Classify() method will subsequently call the Classify method to the underlying classifiers. If features are divided between classifiers, it will pass to each classifier its corresponding feature. For example, if we have age, weight, height and gender. One of the classifiers may take height and weight while another classifier may make a decision based on age and gender.
 
+Potential Layout of the parameter to Classify()
+*Input and return parameters are listed*: Return parameters can be passed by reference to be overriden as in the case of Naive Bayes in mlpack for example.
+
+Parameter | Description
+------------ | -------------
+Data | Features of the points to be classified
+Fusion method | Can be specified at earlier point during or after the construction of the ensemble object. It determines what fusion rule is used to make the decision.
+Classes | The classes returned after classification and fusing 
+Confidence | Confidence Scores of each class
+
+## The Training (Train()) task.
+
+The training is a bit more complex than classification
 # Tests
 
 Testing will involve ongoing development of the modules and the different ensemble methods techniques. This will involve generating some test cases for small modular functions that perform computational or statistical functions. Functions that do classification tasks will be tested against classification datasetst such as the ones available from UCI's machine learning repository [For example, the Iris dataset]. A large testing experiment can be drafted in the form of a tutorial.
