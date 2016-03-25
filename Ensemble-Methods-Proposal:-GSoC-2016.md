@@ -106,7 +106,9 @@ Date | Task
 I am Islam Faisal, decltype(me). I am currently a Junior (rising Senior :) ) double majoring in computer engineering and mathematics at the American University in Cairo. I started my undergraduate studies in fall 2013 and expected to graduate in spring 2018. I did a training on machine learning at Nile University during the summer of 2014 and an internship on speaker verification at Microsoft Research's Advanced Technology Lab in Cairo in 2015. You can explore my [partially] developed website and specifically my CV, coursework and research summary.
 
 CV: http://decltypeme.i2msoft.com/cv
+
 Research Summary: http://decltypeme.i2msoft.com/research
+
 Education: http://decltypeme.i2msoft.com/education
 
 *What languages do you know? Rate your experience level (1-5: rookie-guru) for each.*
@@ -122,12 +124,24 @@ Javascript | 1
 Tools I used | mlpack, HTK, Weka, MSR Identity Toolbox
 
 *Do you have a link to any of your work (i.e. github profile)?*
+
 https://github.com/decltypeme
 
 Have you taken any coursework relevant to machine learning?
 
+I informally [partially] audited a course on neural networks and genetic algorithms. I watched most of Dr. Andrew Ng's lectures on ML. During my training (as in the research summary linked above) at Nile University, I was trained on various machine learning topics such as classification, clustering, ensemble methods, feature selection and dimensionality reduction.
+
 ## Optional Questions
+
+*What are your long-term plans, if you have figured those out yet? Where do you hope to see yourself in 10 years?*
+
+Working in academia after completing my PhD in applied mathematics or [inclusive or] theoretical computer science. Maybe also, co-founding tech- or science- startups or working as a research consultant in the industry along with academia. I see also myself motivating and supervising young students to rock their careers.
+
+Describe the most interesting application of machine learning you can think of, and then describe how you might implement it.
+
+Sentiment analysis of speech. I think a cool way to approach it is to combine the sentiment analysis results applied to the corresponding words after the speech2text process as well as phonetic and amplitude features [relative voice volume, tone of voice ..etc].
 
 *Both algorithm implementation and API design are important parts of mlpack. Which is more difficult? Which is more important? Why?*
 
+In this specific proposal, I believe the algorithm implementation itself is more *important* because we need an ensemble that will outperform its already existing constituting classifiers. However, the API design itself turns out to be the tough part because of the diversity of different classifiers structure, their performance and parameters [if any].
 
