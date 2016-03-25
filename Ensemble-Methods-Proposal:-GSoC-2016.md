@@ -8,7 +8,8 @@
 5. [Tests] (#Tests)
 6. [Documentation] (#Documentation)
 7. [Tentative Schedule] (#Tentative Schedule)
-8. [About Me] (#About Me)
+8. [References] (#references)
+9. [About Me] (#about-me)
 
 # Objective
 The objective is to add support and API for ensemble methods in classification. Ensemble methods group different classifiers together and fuse their "opinions". Often, ensemble methods outperform single classifiers if implemented correctly. This project has two main tracks, a track to fuse results from already-trained models. The other one is training child models from a large dataset to ensure diversity.
