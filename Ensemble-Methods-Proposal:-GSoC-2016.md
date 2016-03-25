@@ -25,8 +25,11 @@ The objective is to add support and API for ensemble methods in classification. 
 
 From \[4\]: 
 1. Untrained Fusers 
+
 1.1. Majority voting
+
 1.2. Maximum of estimated probabilities: 
+
 2. Trained fusers: Neural fuser
 
 From \[3\]:
@@ -34,13 +37,16 @@ From \[3\]:
 
 As in \[5\]:
 4. Bucket of models
+
 5. Stacked Generalization
 
 As in \[1\]:
 6. Injecting Randomness [for neural networks]
+
 7. Manipulating training examples and features
 
 As in https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume11/opitz99a-html/node3.html 
+
 8. Boosting and Bagging [If time permits]
 
 # API design
