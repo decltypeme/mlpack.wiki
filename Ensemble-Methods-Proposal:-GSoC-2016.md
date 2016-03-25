@@ -24,15 +24,17 @@ The objective is to add support and API for ensemble methods in classification. 
 *It is a tentative list however, maybe others will be added or these will be changed.*
 
 From \[4\]: 
+
 1. Untrained Fusers 
 
 1.1. Majority voting
 
-1.2. Maximum of estimated probabilities: 
+1.2. Maximum of estimated probabilities
 
 2. Trained fusers: Neural fuser
 
 From \[3\]:
+
 3. Error-Correcting Out Codes
 
 As in \[5\]:
