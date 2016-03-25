@@ -1,13 +1,13 @@
 # Abstract
 
 ##### Table of Contents  
-1. [Objective](#Objective)  
-2. [Background](#Background)
-3. [What to be implemented] (#What to be implemented)
-4. [API design] (#API design)
-5. [Tests] (#Tests)
-6. [Documentation] (#Documentation)
-7. [Tentative Schedule] (#Tentative Schedule)
+1. [Objective](#objective)  
+2. [Background](#background)
+3. [What to be implemented] (#what-to-be-implemented)
+4. [API design] (#api-design)
+5. [Tests] (#tests)
+6. [Documentation] (#documentation)
+7. [Tentative Schedule] (#tentative-Schedule)
 8. [References] (#references)
 9. [About Me] (#about-me)
 
@@ -19,6 +19,15 @@ The objective is to add support and API for ensemble methods in classification. 
 \[1\] and \[2\] provide an easy to follow introduction of ensemble methods and different methods for constructing ensembles. Two main concepts related to ensemble methods are accuracy of the ensemble classifier and diversity of the underlying classifiers which are discussed in \[3\].
 
 # What to be implemented
+
+It is a tentative list however, maybe others will be added or these will be changed.
+
+From \[4\]: 
+1. Untrained Fusers 
+1.1. Majority voting
+1.2. Maximum of estimated probabilities: 
+2. Trained fusers: Neural fuser
+
 
 # API design
 
@@ -59,7 +68,7 @@ Method | The method used for constructing the ensemble classifier [how the class
 
 # Tests
 
-Testing will involve ongoing development of the modules and the different ensemble methods techniques. This will involve generating some test cases for small modular functions that perform computational or statistical functions. Functions that do classification tasks will be tested against classification datasetst such as the ones available from UCI's machine learning repository [For example, the Iris dataset]. A large testing experiment can be drafted in the form of a tutorial.
+Testing will involve ongoing development of the modules and the different ensemble methods techniques. This will involve generating some test cases for small modular functions that perform computational or statistical functions. Functions that do classification tasks will be tested against classification datasetst such as the ones available from UCI's machine learning repository [For example, the Iris dataset, Annealing, Breast Cancer]. A large testing experiment can be drafted in the form of a tutorial. If time permits, we may experiment with large datasets such as Covertype.
 
 # Documentation
 At the end, documentation of the delivered binaries and API will be delivered and integrated into mlpack. Also, examples will be provided [probably writing tutorials and performing tests will be interleaved].
@@ -89,3 +98,36 @@ Date | Task
 \[2\]: "Rokach, Lior. Ensemble-based classifiers" http://link.springer.com/article/10.1007%2Fs10462-009-9124-7
 
 \[3\]: http://www.clei.org/cleiej/papers/v8i2p1.pdf
+
+\[4\]: Bartosz Krawczyk and Gerald Schaefer. Ensemble Fusion Methods for Medical Data Classification http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6419993
+
+# About me
+
+I am Islam Faisal, decltype(me). I am currently a Junior (rising Senior :) ) double majoring in computer engineering and mathematics at the American University in Cairo. I started my undergraduate studies in fall 2013 and expected to graduate in spring 2018. I did a training on machine learning at Nile University during the summer of 2014 and an internship on speaker verification at Microsoft Research's Advanced Technology Lab in Cairo in 2015. You can explore my [partially] developed website and specifically my CV, coursework and research summary.
+
+CV: http://decltypeme.i2msoft.com/cv
+Research Summary: http://decltypeme.i2msoft.com/research
+Education: http://decltypeme.i2msoft.com/education
+
+*What languages do you know? Rate your experience level (1-5: rookie-guru) for each.*
+
+Language | Rating
+------------ | -------------
+C++ | 5
+C | 4
+Java | 2
+C# | 2
+Python | 1
+Javascript | 1
+Tools I used | mlpack, HTK, Weka, MSR Identity Toolbox
+
+*Do you have a link to any of your work (i.e. github profile)?*
+https://github.com/decltypeme
+
+Have you taken any coursework relevant to machine learning?
+
+## Optional Questions
+
+*Both algorithm implementation and API design are important parts of mlpack. Which is more difficult? Which is more important? Why?*
+
+
