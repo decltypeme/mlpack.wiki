@@ -12,7 +12,7 @@
 9. [About Me] (#about-me)
 
 # Objective
-The objective is to add support and API for ensemble methods in classification. Ensemble methods group different classifiers together and fuse their "opinions". Often, ensemble methods outperform single classifiers if implemented correctly. This project has two main tracks, a track to fuse results from already-trained models. The other one is training child models from a large dataset to ensure diversity.
+The objective is to add support and API for ensemble methods in classification. Ensemble methods group different classifiers together and fuse their "opinions". Often, ensemble methods outperform single classifiers if implemented correctly. This project has two main tracks, a track to fuse results from already-trained models. The other one is training child models from a large dataset to ensure diversity. Also, proper examples, tutorials and documentation will be written.
 
 # Background
 
@@ -20,7 +20,7 @@ The objective is to add support and API for ensemble methods in classification. 
 
 # What to be implemented
 
-It is a tentative list however, maybe others will be added or these will be changed.
+*It is a tentative list however, maybe others will be added or these will be changed.*
 
 From \[4\]: 
 1. Untrained Fusers 
@@ -28,6 +28,15 @@ From \[4\]:
 1.2. Maximum of estimated probabilities: 
 2. Trained fusers: Neural fuser
 
+From \[3\]:
+3. Error-Correcting Out Codes
+
+As in \[5\]:
+4. Bucket of models
+5. Stacked Generalization
+
+As in https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume11/opitz99a-html/node3.html 
+6. Bagging [Depends on time]
 
 # API design
 
@@ -101,6 +110,8 @@ Date | Task
 
 \[4\]: Bartosz Krawczyk and Gerald Schaefer. Ensemble Fusion Methods for Medical Data Classification http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6419993
 
+\[5\]: http://cse-wiki.unl.edu/wiki/index.php/Combining_Classifiers
+
 # About me
 
 I am Islam Faisal, decltype(me). I am currently a Junior (rising Senior :) ) double majoring in computer engineering and mathematics at the American University in Cairo. I started my undergraduate studies in fall 2013 and expected to graduate in spring 2018. I did a training on machine learning at Nile University during the summer of 2014 and an internship on speaker verification at Microsoft Research's Advanced Technology Lab in Cairo in 2015. You can explore my [partially] developed website and specifically my CV, coursework and research summary.
@@ -111,12 +122,13 @@ Research Summary: http://decltypeme.i2msoft.com/research
 
 Education: http://decltypeme.i2msoft.com/education
 
+Contact Details (email, irc,..etc): http://decltypeme.i2msoft.com/contact
+
 *What languages do you know? Rate your experience level (1-5: rookie-guru) for each.*
 
 Language | Rating
 ------------ | -------------
-C++ | 5
-C | 4
+C/C++ | 4, 5 (respectively):  My main programming language at the university; Used them since high school when solving for informatics olympiad qualifications; During my both internships at Microsoft and Nile University. Projects include: MIPS assembler, disassembler and a pipelined simulator; Star Wars Command Line Game; Basic Linux Shell; Several Assignments
 Java | 2
 C# | 2
 Python | 1
@@ -131,6 +143,10 @@ Have you taken any coursework relevant to machine learning?
 
 I informally [partially] audited a course on neural networks and genetic algorithms. I watched most of Dr. Andrew Ng's lectures on ML. During my training (as in the research summary linked above) at Nile University, I was trained on various machine learning topics such as classification, clustering, ensemble methods, feature selection and dimensionality reduction.
 
+What areas of machine learning are you familiar with?
+
+Classification, clustering, feature selection, ensemble methods and deep learning.
+
 ## Optional Questions
 
 *What are your long-term plans, if you have figured those out yet? Where do you hope to see yourself in 10 years?*
@@ -144,4 +160,3 @@ Sentiment analysis of speech. I think a cool way to approach it is to combine th
 *Both algorithm implementation and API design are important parts of mlpack. Which is more difficult? Which is more important? Why?*
 
 In this specific proposal, I believe the algorithm implementation itself is more *important* because we need an ensemble that will outperform its already existing constituting classifiers. However, the API design itself turns out to be the tough part because of the diversity of different classifiers structure, their performance and parameters [if any].
-
