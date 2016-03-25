@@ -23,14 +23,21 @@ The objective is to add support and API for ensemble methods in classification. 
 
 *It is a tentative list however, maybe others will be added or these will be changed.*
 
+As in https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume11/opitz99a-html/node3.html
+
++Boosting and Bagging Methods
+
 From \[4\]: 
 
 + Untrained Fusers (Majority voting and Maximum of estimated probabilities)
-+ Trained fusers: Neural fuser
 
 From \[3\]:
 
 + Error-Correcting Out Codes
+
+And depending on time, maybe one or two of these methods: 
+
++ Trained fusers: Neural fuser From \[4\]
 
 As in \[5\]:
 + Bucket of models
