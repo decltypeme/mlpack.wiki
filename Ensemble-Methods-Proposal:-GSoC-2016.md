@@ -1,3 +1,6 @@
+There is an online version of this proposal. It may be updated later. It is available through github wiki at: 
+https://github.com/decltypeme/mlpack/wiki/Ensemble-Methods-Proposal:-GSoC-2016
+
 ##### Table of Contents  
 1. [Objective](#objective)  
 2. [Background](#background)
@@ -33,8 +36,12 @@ As in \[5\]:
 4. Bucket of models
 5. Stacked Generalization
 
+As in \[1\]:
+6. Injecting Randomness [for neural networks]
+7. Manipulating training examples and features
+
 As in https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume11/opitz99a-html/node3.html 
-6. Bagging [Depends on time]
+8. Boosting and Bagging [If time permits]
 
 # API design
 
@@ -137,24 +144,24 @@ Tools I used | mlpack, HTK, Weka, MSR Identity Toolbox
 
 https://github.com/decltypeme
 
-Have you taken any coursework relevant to machine learning?
+*Have you taken any coursework relevant to machine learning?*
 
 I informally [partially] audited a course on neural networks and genetic algorithms. I watched most of Dr. Andrew Ng's lectures on ML. During my training (as in the research summary linked above) at Nile University, I was trained on various machine learning topics such as classification, clustering, ensemble methods, feature selection and dimensionality reduction.
 
-What areas of machine learning are you familiar with?
+*What areas of machine learning are you familiar with?*
 
 Classification, clustering, feature selection, ensemble methods and deep learning.
 
 ## Optional Questions
 
-*What are your long-term plans, if you have figured those out yet? Where do you hope to see yourself in 10 years?*
+**What are your long-term plans, if you have figured those out yet? Where do you hope to see yourself in 10 years?**
 
 Working in academia after completing my PhD in applied mathematics or [inclusive or] theoretical computer science. Maybe also, co-founding tech- or science- startups or working as a research consultant in the industry along with academia. I see also myself motivating and supervising young students to rock their careers.
 
-Describe the most interesting application of machine learning you can think of, and then describe how you might implement it.
+**Describe the most interesting application of machine learning you can think of, and then describe how you might implement it.**
 
 Sentiment analysis of speech. I think a cool way to approach it is to combine the sentiment analysis results applied to the corresponding words after the speech2text process as well as phonetic and amplitude features [relative voice volume, tone of voice ..etc].
 
-*Both algorithm implementation and API design are important parts of mlpack. Which is more difficult? Which is more important? Why?*
+**Both algorithm implementation and API design are important parts of mlpack. Which is more difficult? Which is more important? Why?**
 
 In this specific proposal, I believe the algorithm implementation itself is more *important* because we need an ensemble that will outperform its already existing constituting classifiers. However, the API design itself turns out to be the tough part because of the diversity of different classifiers structure, their performance and parameters [if any].
