@@ -25,7 +25,7 @@ The objective is to add support and API for ensemble methods in classification. 
 
 As in https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume11/opitz99a-html/node3.html
 
-+Boosting and Bagging Methods
++ Boosting and Bagging Methods
 
 From \[4\]: 
 
