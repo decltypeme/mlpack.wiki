@@ -1,5 +1,3 @@
-# Abstract
-
 ##### Table of Contents  
 1. [Objective](#objective)  
 2. [Background](#background)
