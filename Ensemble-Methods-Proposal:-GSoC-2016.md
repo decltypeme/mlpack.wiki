@@ -27,9 +27,9 @@ From \[4\]:
 
 1. Untrained Fusers 
 
-1.1. Majority voting
+⋅⋅1. Majority voting
 
-1.2. Maximum of estimated probabilities
+⋅⋅2. Maximum of estimated probabilities
 
 2. Trained fusers: Neural fuser
 
