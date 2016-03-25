@@ -26,8 +26,8 @@ The objective is to add support and API for ensemble methods in classification. 
 From \[4\]: 
 
 + Untrained Fusers 
-⋅⋅1. Majority voting
-⋅⋅2. Maximum of estimated probabilities
+1. Majority voting
+2. Maximum of estimated probabilities
 + Trained fusers: Neural fuser
 
 From \[3\]:
