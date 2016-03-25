@@ -35,16 +35,10 @@ From \[3\]:
 As in \[5\]:
 + Bucket of models
 
-+ Stacked Generalization
-
 As in \[1\]:
 + Injecting Randomness [for neural networks]
 
 + Manipulating training examples and features
-
-As in https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume11/opitz99a-html/node3.html 
-
-+ Boosting and Bagging [If time permits]
 
 # API design
 
