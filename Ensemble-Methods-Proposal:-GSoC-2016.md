@@ -1,6 +1,8 @@
 There is an online version of this proposal. It may be updated later. It is available through github wiki at: 
 https://github.com/decltypeme/mlpack/wiki/Ensemble-Methods-Proposal:-GSoC-2016
 
+*If viewing in PDF format, please open external links in a new tab, so that you can come back easily to the PDF.*
+
 ##### Table of Contents  
 1. [Objective](#objective)  
 2. [Background](#background)
