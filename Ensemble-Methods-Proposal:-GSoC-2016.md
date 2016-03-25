@@ -1,9 +1,18 @@
+##### Table of Contents  
+[Headers](#headers)  
+[Emphasis](#emphasis)  
+...snip...    
+<a name="headers"/>
+## Headers
+
 # Objective
 The objective is to add support and API for ensemble methods in classification. Ensemble methods group different classifiers together and fuse their "opinions". Often, ensemble methods outperform single classifiers if implemented correctly. This project has two main tracks, a track to fuse results from already-trained models. The other one is training child models from a large dataset to ensure diversity.
 
 # Background
 
 \[1\] and \[2\] provide an easy to follow introduction of ensemble methods and different methods for constructing ensembles. Two main concepts related to ensemble methods are accuracy of the ensemble classifier and diversity of the underlying classifiers which are discussed in \[3\].
+
+# What to be implemented
 
 # API design
 
