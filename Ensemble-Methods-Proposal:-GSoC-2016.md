@@ -3,7 +3,7 @@ The objective is to add support and API for ensemble methods in classification. 
 
 # Background
 
-\[1\] and \[2\] provides an easy to follow introduction of ensemble methods and different methods for constructing ensembles. 
+\[1\] and \[2\] provide an easy to follow introduction of ensemble methods and different methods for constructing ensembles. Two main concepts related to ensemble methods are accuracy of the ensemble classifier and diversity of the underlying classifiers which are discussed in [3]. 
 
 # API design
 
@@ -44,3 +44,5 @@ At the end, documentation of the delivered binaries and API will be delivered an
 \[1\]: "Dietterich, Thomas G. Ensemble Methods in Machine Learning" http://web.engr.oregonstate.edu/~tgd/publications/mcs-ensembles.pdf
 
 \[2\]: "Rokach, Lior. Ensemble-based classifiers" http://link.springer.com/article/10.1007%2Fs10462-009-9124-7
+
+[3]: http://www.clei.org/cleiej/papers/v8i2p1.pdf
