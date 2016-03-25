@@ -49,6 +49,25 @@ Testing will involve ongoing development of the modules and the different ensemb
 # Documentation
 At the end, documentation of the delivered binaries and API will be delivered and integrated into mlpack. Also, examples will be provided [probably writing tutorials and performing tests will be interleaved].
 
+## Tentative Schedule
+I plan to dedicate around 5-8 hours for 5 days/week. The following is a **tentative** schedule for how the project timeline may look like.
+
+Date | Task
+------------ | -------------
+23 May - 26 May | Discuss and propose a detailed design of how the API will look like 
+29 May - 2 June | Code Refactoring and updates of existing mlpack classifiers
+5 June - 9 June | 
+12 June - 16 June | 
+19 June - 23 June | 
+26 June - 30 June | 
+3 July - 7 July | 
+10 July - 14 July | 
+17 July - 21 July | 
+24 July - 28 July | 
+31 July - 4 August | 
+7 August - 11 August | 
+14 August - 23 August |
+
 # References
 \[1\]: "Dietterich, Thomas G. Ensemble Methods in Machine Learning" http://web.engr.oregonstate.edu/~tgd/publications/mcs-ensembles.pdf
 
